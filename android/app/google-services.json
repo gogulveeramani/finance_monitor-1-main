@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897296000514",
+    "project_id": "finance-monitor-a30b1",
+    "storage_bucket": "finance-monitor-a30b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897296000514:android:d779b3ffde0b260027691b",
+        "android_client_info": {
+          "package_name": "com.example.finance_monitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJI-Kyii_0Qa2KMUEuw-SAjDoAF8k9XiA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

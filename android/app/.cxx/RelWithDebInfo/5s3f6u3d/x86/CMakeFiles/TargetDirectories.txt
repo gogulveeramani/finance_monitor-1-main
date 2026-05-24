@@ -1,0 +1,2 @@
+/Users/gogulveeramani/Downloads/finance_monitor-1-main/android/app/.cxx/RelWithDebInfo/5s3f6u3d/x86/CMakeFiles/edit_cache.dir
+/Users/gogulveeramani/Downloads/finance_monitor-1-main/android/app/.cxx/RelWithDebInfo/5s3f6u3d/x86/CMakeFiles/rebuild_cache.dir
